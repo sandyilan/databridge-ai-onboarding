@@ -1,0 +1,8 @@
+fastapi[standard]
+sqlalchemy
+psycopg[binary]
+streamlit
+requests
+openpyxl
+openai
+python-dotenv
