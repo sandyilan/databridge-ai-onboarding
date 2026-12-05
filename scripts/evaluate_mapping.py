@@ -65,7 +65,10 @@ def ollama_mapping(columns):
     )
     response.raise_for_status()
     parsed = AIAssistedMapping.model_validate(json.loads(response.json()["message"]["content"]))
-    return {field: value.column for field, value in parsed.model_dump().items()}
+    return {
+        field: value["column"] if isinstance(value, dict) else value.column
+        for field, value in parsed.model_dump().items()
+    }
 
 
 def score_provider(variants, provider):
@@ -75,7 +78,7 @@ def score_provider(variants, provider):
         try:
             prediction = suggest_mapping(variant["headers"]) if provider == "rules" else ollama_mapping(variant["headers"])
             scores.append(exact_field_accuracy(prediction, variant["expected"]))
-        except (requests.RequestException, ValueError, KeyError) as error:
+        except (requests.RequestException, ValueError, KeyError, TypeError, AttributeError) as error:
             failures.append({"variant": variant["name"], "error": type(error).__name__})
 
     return {
