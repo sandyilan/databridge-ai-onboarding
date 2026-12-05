@@ -6,7 +6,9 @@ DataBridge turns inconsistent depot shipment exports into validated shipment rec
 
 ## Demo
 
-Add a dashboard screenshot to `docs/demo/databridge-dashboard.png` and a recording link here before sharing the repository publicly. A video URL is deliberately not fabricated.
+![DataBridge upload result](docs/demo/databridge-dashboard.png)
+
+Add a real demo-video URL here after recording. A link is not invented when no recording exists.
 
 ## What it does
 
