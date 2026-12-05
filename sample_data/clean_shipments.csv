@@ -1,0 +1,3 @@
+shipment_id,origin,destination,ship_date,delivered_at,status
+SHP-1001,Chennai,Bengaluru,2026-10-20,2026-10-21,delivered
+SHP-1002,Hyderabad,Pune,2026-10-20,2026-10-22,delivered

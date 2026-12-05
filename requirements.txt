@@ -4,5 +4,5 @@ psycopg[binary]
 streamlit
 requests
 openpyxl
-openai
 python-dotenv
+pytest

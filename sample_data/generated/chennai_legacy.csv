@@ -1,0 +1,1001 @@
+Load ID,Origin,Destination,Ship Date,Delivered At,Status
+SHP-00001,Chennai,Chennai,2026-10-02,,exception
+SHP-00002,Kochi,Hyderabad,2026-10-03,,exception
+SHP-00003,Hyderabad,Bengaluru,2026-10-04,2026-10-05,delivered
+SHP-00004,Bengaluru,Bengaluru,2026-10-05,2026-10-06,delivered
+SHP-00005,Chennai,Pune,2026-10-06,,exception
+SHP-00006,Chennai,Chennai,2026-10-07,,in transit
+SHP-00007,Hyderabad,Hyderabad,2026-10-08,2026-10-09,delivered
+SHP-00008,Pune,Chennai,2026-10-09,,exception
+SHP-00009,Hyderabad,Bengaluru,2026-10-10,,exception
+SHP-00010,Bengaluru,Pune,2026-10-11,,exception
+SHP-00011,Hyderabad,Mumbai,2026-10-12,,in transit
+SHP-00012,Kochi,Goa,2026-10-13,,exception
+SHP-00013,Goa,Goa,2026-10-14,2026-10-15,delivered
+SHP-00014,Bengaluru,Mumbai,2026-10-15,2026-10-16,delivered
+SHP-00015,Kochi,Hyderabad,2026-10-16,,in transit
+SHP-00016,Goa,Kochi,2026-10-17,2026-10-18,delivered
+SHP-00017,Chennai,Mumbai,2026-10-18,2026-10-19,delivered
+SHP-00018,Kochi,Goa,2026-10-19,2026-10-20,delivered
+SHP-00019,Pune,Kochi,2026-10-20,,in transit
+SHP-00020,Bengaluru,Mumbai,2026-10-21,2026-10-22,delivered
+SHP-00021,Chennai,Mumbai,2026-10-22,,exception
+SHP-00022,Pune,Kochi,2026-10-23,2026-10-24,delivered
+SHP-00023,Pune,Goa,2026-10-24,,exception
+SHP-00024,Pune,Hyderabad,2026-10-25,,in transit
+SHP-00025,Chennai,Chennai,2026-10-26,,exception
+SHP-00026,Hyderabad,Goa,2026-10-27,,exception
+SHP-00027,Chennai,Goa,2026-10-28,,in transit
+SHP-00028,Goa,Chennai,2026-10-01,2026-10-02,delivered
+SHP-00029,Kochi,Mumbai,2026-10-02,,in transit
+SHP-00030,Goa,Kochi,2026-10-03,,exception
+SHP-00031,Kochi,Kochi,2026-10-04,2026-10-05,delivered
+SHP-00032,Bengaluru,Kochi,2026-10-05,2026-10-06,delivered
+SHP-00033,Bengaluru,Bengaluru,2026-10-06,,exception
+SHP-00034,Pune,Bengaluru,2026-10-07,2026-10-08,delivered
+SHP-00035,Pune,Bengaluru,2026-10-08,2026-10-09,delivered
+SHP-00036,Hyderabad,Mumbai,2026-10-09,2026-10-10,delivered
+SHP-00037,Kochi,Bengaluru,2026-10-10,,in transit
+SHP-00038,Pune,Hyderabad,2026-10-11,,exception
+SHP-00039,Kochi,Goa,2026-10-12,,exception
+SHP-00040,Hyderabad,Goa,2026-10-13,2026-10-14,delivered
+SHP-00041,Goa,Kochi,2026-10-14,2026-10-15,delivered
+SHP-00042,Kochi,Chennai,2026-10-15,,in transit
+SHP-00043,Pune,Bengaluru,2026-10-16,2026-10-17,delivered
+SHP-00044,Hyderabad,Bengaluru,2026-10-17,,in transit
+SHP-00045,Mumbai,Bengaluru,2026-10-18,,in transit
+SHP-00046,Hyderabad,Kochi,2026-10-19,,in transit
+SHP-00047,Hyderabad,Bengaluru,2026-10-20,2026-10-21,delivered
+SHP-00048,Pune,Kochi,2026-10-21,,exception
+SHP-00049,Pune,Mumbai,2026-10-22,,exception
+SHP-00050,Mumbai,Kochi,2026-10-23,,exception
+SHP-00051,Hyderabad,Pune,2026-10-24,2026-10-25,delivered
+SHP-00052,Chennai,Goa,2026-10-25,,in transit
+SHP-00053,Goa,Chennai,2026-10-26,2026-10-27,delivered
+SHP-00054,Bengaluru,Hyderabad,2026-10-27,2026-10-28,delivered
+SHP-00055,Mumbai,Pune,2026-10-28,,exception
+SHP-00056,Mumbai,Mumbai,2026-10-01,2026-10-02,delivered
+SHP-00057,Mumbai,Pune,2026-10-02,,exception
+SHP-00058,Pune,Goa,2026-10-03,,in transit
+SHP-00059,Bengaluru,Bengaluru,2026-10-04,2026-10-05,delivered
+SHP-00060,Bengaluru,Pune,2026-10-05,2026-10-06,delivered
+SHP-00061,Goa,Bengaluru,2026-10-06,,in transit
+SHP-00062,Chennai,Kochi,2026-10-07,,in transit
+SHP-00063,Hyderabad,Mumbai,2026-10-08,,in transit
+SHP-00064,Bengaluru,Bengaluru,2026-10-09,2026-10-10,delivered
+SHP-00065,Pune,Goa,2026-10-10,,in transit
+SHP-00066,Pune,Chennai,2026-10-11,2026-10-12,delivered
+SHP-00067,Kochi,Goa,2026-10-12,,exception
+SHP-00068,Pune,Pune,2026-10-13,,exception
+SHP-00069,Hyderabad,Kochi,2026-10-14,2026-10-15,delivered
+SHP-00070,Pune,Goa,2026-10-15,2026-10-16,delivered
+SHP-00071,Chennai,Pune,2026-10-16,,exception
+SHP-00072,Mumbai,Chennai,2026-10-17,,in transit
+SHP-00073,Kochi,Goa,2026-10-18,2026-10-19,delivered
+SHP-00074,Hyderabad,Chennai,2026-10-19,,in transit
+SHP-00075,Pune,Chennai,2026-10-20,2026-10-21,delivered
+SHP-00076,Bengaluru,Mumbai,2026-10-21,2026-10-22,delivered
+SHP-00077,Goa,Pune,2026-10-22,2026-10-23,delivered
+SHP-00078,Hyderabad,Bengaluru,2026-10-23,2026-10-24,delivered
+SHP-00079,Pune,Hyderabad,2026-10-24,,in transit
+SHP-00080,Pune,Goa,2026-10-25,,in transit
+SHP-00081,Mumbai,Hyderabad,2026-10-26,,exception
+SHP-00082,Goa,Bengaluru,2026-10-27,,exception
+SHP-00083,Hyderabad,Bengaluru,2026-10-28,,exception
+SHP-00084,Mumbai,Bengaluru,2026-10-01,,in transit
+SHP-00085,Kochi,Mumbai,2026-10-02,,exception
+SHP-00086,Mumbai,Chennai,2026-10-03,,exception
+SHP-00087,Hyderabad,Chennai,2026-10-04,2026-10-05,delivered
+SHP-00088,Chennai,Pune,2026-10-05,,in transit
+SHP-00089,Hyderabad,Pune,2026-10-06,,exception
+SHP-00090,Chennai,Chennai,2026-10-07,2026-10-08,delivered
+SHP-00091,Bengaluru,Chennai,2026-10-08,,exception
+SHP-00092,Chennai,Chennai,2026-10-09,2026-10-10,delivered
+SHP-00093,Chennai,Pune,2026-10-10,,in transit
+SHP-00094,Kochi,Bengaluru,2026-10-11,2026-10-12,delivered
+SHP-00095,Hyderabad,Pune,2026-10-12,,in transit
+SHP-00096,Bengaluru,Pune,2026-10-13,2026-10-14,delivered
+SHP-00097,Mumbai,Hyderabad,2026-10-14,,exception
+SHP-00098,Goa,Mumbai,2026-10-15,,in transit
+SHP-00099,Chennai,Chennai,2026-10-16,2026-10-17,delivered
+SHP-00100,Mumbai,Kochi,2026-10-17,,exception
+SHP-00100,Mumbai,Mumbai,2026-10-18,,in transit
+SHP-00102,Chennai,Bengaluru,2026-10-19,,exception
+SHP-00103,Bengaluru,Chennai,2026-10-20,,exception
+SHP-00104,Mumbai,Bengaluru,2026-10-21,2026-10-22,delivered
+SHP-00105,Goa,Goa,2026-10-22,,in transit
+SHP-00106,Hyderabad,Hyderabad,2026-10-23,2026-10-24,delivered
+SHP-00107,Pune,Mumbai,2026-10-24,2026-10-25,delivered
+SHP-00108,Mumbai,Hyderabad,2026-10-25,2026-10-26,delivered
+SHP-00109,Mumbai,Hyderabad,2026-10-26,,in transit
+SHP-00110,Mumbai,Goa,2026-10-27,2026-10-28,delivered
+SHP-00111,Chennai,Chennai,2026-10-28,,exception
+SHP-00112,Pune,Goa,2026-10-01,,exception
+SHP-00113,Chennai,Goa,2026-10-02,2026-10-03,delivered
+SHP-00114,Hyderabad,Mumbai,2026-10-03,2026-10-04,delivered
+SHP-00115,Mumbai,Hyderabad,2026-10-04,,in transit
+SHP-00116,Chennai,Hyderabad,2026-10-05,,in transit
+SHP-00117,Chennai,Mumbai,2026-10-06,,in transit
+SHP-00118,Goa,Goa,2026-10-07,,in transit
+SHP-00119,Kochi,Mumbai,2026-10-08,,in transit
+SHP-00120,Bengaluru,Goa,2026-10-09,,exception
+SHP-00121,Bengaluru,Bengaluru,2026-10-10,,exception
+SHP-00122,Hyderabad,Hyderabad,2026-10-11,,in transit
+SHP-00123,Hyderabad,Chennai,2026-10-12,,in transit
+SHP-00124,Bengaluru,Pune,2026-10-13,,exception
+SHP-00125,Bengaluru,Kochi,2026-10-14,2026-10-15,delivered
+SHP-00126,Chennai,Pune,2026-10-15,2026-10-16,delivered
+SHP-00127,Pune,Goa,2026-10-16,,in transit
+SHP-00128,Hyderabad,Chennai,2026-10-17,,exception
+SHP-00129,Chennai,Goa,2026-10-18,,exception
+SHP-00130,Chennai,Pune,2026-10-19,2026-10-20,delivered
+SHP-00131,Bengaluru,Goa,2026-10-20,2026-10-21,delivered
+SHP-00132,Mumbai,Chennai,2026-10-21,2026-10-22,delivered
+SHP-00133,Hyderabad,Pune,2026-10-22,,exception
+SHP-00134,Chennai,Pune,2026-10-23,,exception
+SHP-00135,Mumbai,Bengaluru,2026-10-24,2026-10-25,delivered
+SHP-00136,Pune,Pune,2026-10-25,,exception
+,Kochi,Hyderabad,2026-10-26,,in transit
+SHP-00138,Bengaluru,Kochi,2026-10-27,,exception
+SHP-00139,Kochi,Mumbai,2026-10-28,2026-10-28,delivered
+SHP-00140,Bengaluru,Bengaluru,2026-10-01,2026-10-02,delivered
+SHP-00141,Mumbai,Kochi,2026-10-02,,in transit
+SHP-00142,Chennai,Mumbai,2026-10-03,2026-10-04,delivered
+SHP-00143,Pune,Chennai,2026-10-04,,exception
+SHP-00144,Pune,Hyderabad,2026-10-05,2026-10-06,delivered
+SHP-00145,Kochi,Hyderabad,2026-10-06,,exception
+SHP-00146,Chennai,Hyderabad,2026-10-07,,in transit
+SHP-00147,Kochi,Hyderabad,2026-10-08,,in transit
+SHP-00148,Goa,Pune,2026-10-09,,in transit
+SHP-00149,Kochi,Pune,2026-10-10,,exception
+SHP-00150,Pune,Chennai,2026-10-11,,exception
+SHP-00151,Goa,Pune,2026-10-12,,exception
+SHP-00152,Bengaluru,Chennai,2026-10-13,,in transit
+SHP-00153,Kochi,Chennai,2026-10-14,2026-10-15,delivered
+SHP-00154,Bengaluru,Pune,2026-10-15,2026-10-16,delivered
+SHP-00155,Kochi,Kochi,2026-10-16,2026-10-17,delivered
+SHP-00156,Hyderabad,Bengaluru,2026-10-17,,exception
+SHP-00157,Hyderabad,Bengaluru,2026-10-18,,in transit
+SHP-00158,Goa,Kochi,2026-10-19,,exception
+SHP-00159,Mumbai,Kochi,2026-10-20,,exception
+SHP-00160,Chennai,Bengaluru,2026-10-21,2026-10-22,delivered
+SHP-00161,Goa,Kochi,2026-10-22,,in transit
+SHP-00162,Chennai,Kochi,2026-10-23,2026-10-24,delivered
+SHP-00163,Bengaluru,Kochi,2026-10-24,2026-10-25,delivered
+SHP-00164,Bengaluru,Mumbai,2026-10-25,2026-10-26,delivered
+SHP-00165,Bengaluru,Mumbai,2026-10-26,,exception
+SHP-00166,Chennai,Chennai,2026-10-27,,exception
+SHP-00167,Bengaluru,Hyderabad,2026-10-28,2026-10-28,delivered
+SHP-00168,Chennai,Goa,2026-10-01,,exception
+SHP-00169,Pune,Pune,2026-10-02,,in transit
+SHP-00170,Mumbai,Hyderabad,2026-10-03,2026-10-04,delivered
+SHP-00171,Kochi,Kochi,2026-10-04,2026-10-05,delivered
+SHP-00172,Kochi,Hyderabad,2026-10-05,2026-10-06,delivered
+SHP-00173,Hyderabad,Bengaluru,2026-10-06,,exception
+SHP-00174,Kochi,Goa,2026-10-07,2026-10-08,delivered
+SHP-00175,Goa,Mumbai,2026-10-08,,exception
+SHP-00176,Bengaluru,Hyderabad,2026-10-09,,exception
+SHP-00177,Goa,Hyderabad,2026-10-10,2026-10-11,delivered
+SHP-00178,Mumbai,Chennai,2026-10-11,2026-10-12,delivered
+SHP-00179,Bengaluru,Kochi,2026-10-12,2026-10-13,delivered
+SHP-00180,Goa,Bengaluru,2026-10-13,,in transit
+SHP-00181,Goa,Hyderabad,2026-10-14,,exception
+SHP-00182,Hyderabad,Goa,2026-10-15,,in transit
+SHP-00183,Chennai,Mumbai,2026-10-16,,exception
+SHP-00184,Goa,Mumbai,2026-10-17,2026-10-18,delivered
+SHP-00185,Hyderabad,Goa,2026-10-18,2026-10-19,delivered
+SHP-00186,Kochi,Kochi,2026-10-19,,in transit
+SHP-00187,Hyderabad,Chennai,2026-10-20,2026-10-21,delivered
+SHP-00188,Hyderabad,Mumbai,2026-10-21,,exception
+SHP-00189,Kochi,Goa,2026-10-22,,in transit
+SHP-00190,Goa,Kochi,2026-10-23,2026-10-24,delivered
+SHP-00191,Bengaluru,Pune,2026-10-24,,in transit
+SHP-00192,Bengaluru,Goa,2026-10-25,,in transit
+SHP-00193,Kochi,Chennai,2026-10-26,,exception
+SHP-00194,Kochi,Hyderabad,2026-10-27,2026-10-28,delivered
+SHP-00195,Kochi,Chennai,2026-10-28,,exception
+SHP-00196,Pune,Mumbai,2026-10-01,2026-10-02,delivered
+SHP-00197,Bengaluru,Goa,2026-10-02,,in transit
+SHP-00198,Mumbai,Pune,2026-10-03,,in transit
+SHP-00199,Chennai,Mumbai,2026-10-04,,exception
+SHP-00200,Hyderabad,Kochi,2026-10-05,,exception
+SHP-00201,Bengaluru,Mumbai,2026-10-06,2026-10-07,delivered
+SHP-00201,Pune,Goa,2026-10-07,2026-10-08,delivered
+SHP-00203,Bengaluru,Bengaluru,2026-10-08,,exception
+SHP-00204,Bengaluru,Bengaluru,2026-10-09,,exception
+SHP-00205,Kochi,Mumbai,2026-10-10,2026-10-11,delivered
+SHP-00206,Bengaluru,Kochi,2026-10-11,2026-10-12,delivered
+SHP-00207,Kochi,Bengaluru,2026-10-12,,exception
+SHP-00208,Bengaluru,Kochi,2026-10-13,2026-10-14,delivered
+SHP-00209,Kochi,Bengaluru,2026-10-14,,exception
+SHP-00210,Kochi,Mumbai,2026-10-15,,in transit
+SHP-00211,Kochi,Pune,2026-10-16,,exception
+SHP-00212,Hyderabad,Mumbai,2026-10-17,2026-10-18,delivered
+SHP-00213,Mumbai,Bengaluru,2026-10-18,,exception
+SHP-00214,Hyderabad,Pune,2026-10-19,,exception
+SHP-00215,Kochi,Mumbai,2026-10-20,,exception
+SHP-00216,Goa,Chennai,2026-10-21,,exception
+SHP-00217,Kochi,Hyderabad,2026-10-22,,in transit
+SHP-00218,Goa,Pune,2026-10-23,,in transit
+SHP-00219,Bengaluru,Kochi,2026-10-24,,exception
+SHP-00220,Mumbai,Mumbai,2026-10-25,,in transit
+SHP-00221,Hyderabad,Pune,2026-10-26,,exception
+SHP-00222,Goa,Goa,2026-10-27,,in transit
+SHP-00223,Hyderabad,Bengaluru,2026-10-28,,exception
+SHP-00224,Kochi,Pune,2026-10-01,2026-10-02,delivered
+SHP-00225,Bengaluru,Pune,2026-10-02,,exception
+SHP-00226,Chennai,Goa,2026-10-03,,in transit
+SHP-00227,Bengaluru,Kochi,2026-10-04,2026-10-05,delivered
+SHP-00228,Goa,Hyderabad,2026-10-05,2026-10-06,delivered
+SHP-00229,Chennai,Chennai,2026-10-06,2026-10-07,delivered
+SHP-00230,Mumbai,Pune,2026-10-07,2026-10-08,delivered
+SHP-00231,Mumbai,Mumbai,2026-10-08,2026-10-09,delivered
+SHP-00232,Pune,Hyderabad,2026-10-09,,exception
+SHP-00233,Bengaluru,Mumbai,2026-10-10,,exception
+SHP-00234,Mumbai,Hyderabad,2026-10-11,,in transit
+SHP-00235,Bengaluru,Bengaluru,2026-10-12,2026-10-13,delivered
+SHP-00236,Goa,Goa,2026-10-13,2026-10-14,delivered
+SHP-00237,Goa,Mumbai,2026-10-14,2026-10-15,delivered
+SHP-00238,Hyderabad,Goa,2026-10-15,2026-10-16,delivered
+SHP-00239,Pune,Mumbai,2026-10-16,,exception
+SHP-00240,Pune,Hyderabad,2026-10-17,2026-10-18,delivered
+SHP-00241,Mumbai,Hyderabad,2026-10-18,2026-10-19,delivered
+SHP-00242,Bengaluru,Pune,2026-10-19,,in transit
+SHP-00243,Pune,Kochi,2026-10-20,,exception
+SHP-00244,Pune,Goa,2026-10-21,,in transit
+SHP-00245,Pune,Mumbai,2026-10-22,,exception
+SHP-00246,Mumbai,Hyderabad,2026-10-23,,exception
+SHP-00247,Goa,Mumbai,2026-10-24,,exception
+SHP-00248,Kochi,Goa,2026-10-25,,in transit
+SHP-00249,Goa,Bengaluru,2026-10-26,2026-10-27,delivered
+SHP-00250,Goa,Goa,2026-10-27,,in transit
+SHP-00251,Mumbai,Bengaluru,2026-10-28,,exception
+SHP-00252,Kochi,Mumbai,2026-10-01,2026-10-02,delivered
+SHP-00253,Bengaluru,Kochi,2026-10-02,2026-10-03,delivered
+SHP-00254,Kochi,Kochi,2026-10-03,2026-10-04,delivered
+SHP-00255,Pune,Chennai,2026-10-04,,in transit
+SHP-00256,Hyderabad,Hyderabad,2026-10-05,2026-10-06,delivered
+SHP-00257,Bengaluru,Hyderabad,2026-10-06,,in transit
+SHP-00258,Hyderabad,Chennai,2026-10-07,,exception
+SHP-00259,Mumbai,Kochi,2026-10-08,,in transit
+SHP-00260,Mumbai,Mumbai,2026-10-09,,exception
+SHP-00261,Hyderabad,Goa,2026-10-10,2026-10-11,delivered
+SHP-00262,Mumbai,Goa,2026-10-11,,in transit
+SHP-00263,Bengaluru,Chennai,2026-10-12,,exception
+SHP-00264,Mumbai,Mumbai,2026-10-13,,exception
+SHP-00265,Kochi,Kochi,2026-10-14,2026-10-15,delivered
+SHP-00266,Goa,Goa,2026-10-15,,in transit
+SHP-00267,Pune,Bengaluru,2026-10-16,,in transit
+SHP-00268,Pune,Goa,2026-10-17,,exception
+SHP-00269,Hyderabad,Mumbai,2026-10-18,,exception
+SHP-00270,Kochi,Mumbai,2026-10-19,2026-10-20,delivered
+SHP-00271,Chennai,Mumbai,2026-10-20,,in transit
+SHP-00272,Bengaluru,Bengaluru,2026-10-21,,in transit
+SHP-00273,Bengaluru,Hyderabad,2026-10-22,,in transit
+,Hyderabad,Pune,2026-10-23,,in transit
+SHP-00275,Chennai,Mumbai,2026-10-24,,exception
+SHP-00276,Pune,Bengaluru,2026-10-25,,exception
+SHP-00277,Chennai,Bengaluru,2026-10-26,2026-10-27,delivered
+SHP-00278,Hyderabad,Goa,2026-10-27,,in transit
+SHP-00279,Hyderabad,Chennai,2026-10-28,,in transit
+SHP-00280,Mumbai,Kochi,2026-10-01,,in transit
+SHP-00281,Mumbai,Kochi,2026-10-02,2026-10-03,delivered
+SHP-00282,Goa,Mumbai,2026-10-03,,in transit
+SHP-00283,Goa,Goa,2026-10-04,,in transit
+SHP-00284,Kochi,Goa,2026-10-05,,in transit
+SHP-00285,Mumbai,Chennai,2026-10-06,2026-10-07,delivered
+SHP-00286,Pune,Chennai,2026-10-07,,exception
+SHP-00287,Hyderabad,Bengaluru,2026-10-08,,in transit
+SHP-00288,Goa,Bengaluru,2026-10-09,2026-10-10,delivered
+SHP-00289,Goa,Chennai,2026-10-10,2026-10-11,delivered
+SHP-00290,Hyderabad,Goa,2026-10-11,2026-10-12,delivered
+SHP-00291,Pune,Hyderabad,2026-10-12,2026-10-13,delivered
+SHP-00292,Hyderabad,Mumbai,2026-10-13,2026-10-14,delivered
+SHP-00293,Chennai,Pune,2026-10-14,,exception
+SHP-00294,Mumbai,Bengaluru,2026-10-15,2026-10-16,delivered
+SHP-00295,Goa,Kochi,2026-10-16,,in transit
+SHP-00296,Pune,Pune,2026-10-17,2026-10-18,delivered
+SHP-00297,Bengaluru,Chennai,2026-10-18,,exception
+SHP-00298,Kochi,Chennai,2026-10-19,2026-10-20,delivered
+SHP-00299,Chennai,Kochi,2026-10-20,,exception
+SHP-00300,Bengaluru,Mumbai,2026-10-21,,exception
+SHP-00301,Bengaluru,Hyderabad,2026-10-22,,in transit
+SHP-00302,Pune,Bengaluru,2026-10-23,2026-10-24,delivered
+SHP-00302,Hyderabad,Chennai,2026-10-24,,exception
+SHP-00304,Goa,Kochi,2026-10-25,,exception
+SHP-00305,Pune,Goa,2026-10-26,,exception
+SHP-00306,Goa,Pune,2026-10-27,2026-10-28,delivered
+SHP-00307,Kochi,Pune,2026-10-28,2026-10-28,delivered
+SHP-00308,Bengaluru,Kochi,2026-10-01,,in transit
+SHP-00309,Pune,Bengaluru,2026-10-02,2026-10-03,delivered
+SHP-00310,Chennai,Goa,2026-10-03,,in transit
+SHP-00311,Goa,Mumbai,2026-10-04,,in transit
+SHP-00312,Mumbai,Kochi,2026-10-05,2026-10-06,delivered
+SHP-00313,Goa,Mumbai,2026-10-06,,exception
+SHP-00314,Hyderabad,Mumbai,2026-10-07,,exception
+SHP-00315,Bengaluru,Pune,2026-10-08,2026-10-09,delivered
+SHP-00316,Kochi,Pune,2026-10-09,,exception
+SHP-00317,Goa,Mumbai,2026-10-10,,exception
+SHP-00318,Mumbai,Goa,2026-10-11,,in transit
+SHP-00319,Pune,Kochi,2026-10-12,,exception
+SHP-00320,Goa,Hyderabad,2026-10-13,,in transit
+SHP-00321,Kochi,Mumbai,2026-10-14,2026-10-15,delivered
+SHP-00322,Goa,Mumbai,2026-10-15,2026-10-16,delivered
+SHP-00323,Pune,Bengaluru,2026-10-16,,exception
+SHP-00324,Kochi,Chennai,2026-10-17,,in transit
+SHP-00325,Goa,Kochi,2026-10-18,,in transit
+SHP-00326,Mumbai,Hyderabad,2026-10-19,2026-10-20,delivered
+SHP-00327,Goa,Kochi,2026-10-20,,in transit
+SHP-00328,Kochi,Pune,2026-10-21,,in transit
+SHP-00329,Kochi,Pune,2026-10-22,,exception
+SHP-00330,Pune,Hyderabad,2026-10-23,2026-10-24,delivered
+SHP-00331,Hyderabad,Bengaluru,2026-10-24,2026-10-25,delivered
+SHP-00332,Mumbai,Pune,2026-10-25,,in transit
+SHP-00333,Bengaluru,Mumbai,2026-10-26,2026-10-27,delivered
+SHP-00334,Bengaluru,Mumbai,2026-10-27,,exception
+SHP-00335,Goa,Chennai,2026-10-28,,in transit
+SHP-00336,Kochi,Hyderabad,2026-10-01,2026-10-02,delivered
+SHP-00337,Bengaluru,Hyderabad,2026-10-02,,in transit
+SHP-00338,Bengaluru,Pune,2026-10-03,,in transit
+SHP-00339,Mumbai,Pune,2026-10-04,,in transit
+SHP-00340,Kochi,Mumbai,2026-10-05,,exception
+SHP-00341,Pune,Kochi,2026-10-06,,exception
+SHP-00342,Bengaluru,Mumbai,2026-10-07,,in transit
+SHP-00343,Kochi,Kochi,2026-10-08,,in transit
+SHP-00344,Chennai,Bengaluru,2026-10-09,2026-10-10,delivered
+SHP-00345,Kochi,Chennai,2026-10-10,2026-10-11,delivered
+SHP-00346,Pune,Goa,2026-10-11,,exception
+SHP-00347,Hyderabad,Hyderabad,2026-10-12,,exception
+SHP-00348,Bengaluru,Mumbai,2026-10-13,2026-10-14,delivered
+SHP-00349,Bengaluru,Pune,2026-10-14,,in transit
+SHP-00350,Pune,Kochi,2026-10-15,,exception
+SHP-00351,Goa,Hyderabad,2026-10-16,2026-10-17,delivered
+SHP-00352,Hyderabad,Kochi,2026-10-17,,in transit
+SHP-00353,Kochi,Chennai,2026-10-18,2026-10-19,delivered
+SHP-00354,Pune,Hyderabad,2026-10-19,,exception
+SHP-00355,Chennai,Chennai,2026-10-20,,in transit
+SHP-00356,Kochi,Bengaluru,2026-10-21,,exception
+SHP-00357,Bengaluru,Goa,2026-10-22,2026-10-23,delivered
+SHP-00358,Chennai,Goa,2026-10-23,,in transit
+SHP-00359,Pune,Kochi,2026-10-24,2026-10-25,delivered
+SHP-00360,Mumbai,Mumbai,2026-10-25,,in transit
+SHP-00361,Hyderabad,Chennai,2026-10-26,,in transit
+SHP-00362,Goa,Mumbai,2026-10-27,,in transit
+SHP-00363,Goa,Chennai,2026-10-28,2026-10-28,delivered
+SHP-00364,Mumbai,Chennai,2026-10-01,,in transit
+SHP-00365,Bengaluru,Bengaluru,2026-10-02,,exception
+SHP-00366,Hyderabad,Hyderabad,2026-10-03,2026-10-04,delivered
+SHP-00367,Kochi,Chennai,2026-10-04,,exception
+SHP-00368,Chennai,Pune,2026-10-05,2026-10-06,delivered
+SHP-00369,Pune,Pune,2026-10-06,,in transit
+SHP-00370,Hyderabad,Goa,2026-10-07,,exception
+SHP-00371,Mumbai,Mumbai,2026-10-08,,exception
+SHP-00372,Kochi,Goa,2026-10-09,,in transit
+SHP-00373,Mumbai,Kochi,2026-10-10,,exception
+SHP-00374,Pune,Chennai,2026-10-11,,exception
+SHP-00375,Bengaluru,Chennai,2026-10-12,,exception
+SHP-00376,Bengaluru,Hyderabad,2026-10-13,2026-10-14,delivered
+SHP-00377,Bengaluru,Chennai,2026-10-14,,in transit
+SHP-00378,Hyderabad,Hyderabad,2026-10-15,2026-10-16,delivered
+SHP-00379,Chennai,Hyderabad,2026-10-16,,exception
+SHP-00380,Mumbai,Mumbai,2026-10-17,2026-10-18,delivered
+SHP-00381,Pune,Mumbai,2026-10-18,,exception
+SHP-00382,Chennai,Hyderabad,2026-10-19,,in transit
+SHP-00383,Bengaluru,Kochi,2026-10-20,,in transit
+SHP-00384,Goa,Mumbai,2026-10-21,,exception
+SHP-00385,Bengaluru,Hyderabad,2026-10-22,2026-10-23,delivered
+SHP-00386,Goa,Goa,2026-10-23,,in transit
+SHP-00387,Pune,Bengaluru,2026-10-24,,exception
+SHP-00388,Mumbai,Chennai,2026-10-25,2026-10-26,delivered
+SHP-00389,Hyderabad,Bengaluru,2026-10-26,,exception
+SHP-00390,Kochi,Goa,2026-10-27,2026-10-28,delivered
+SHP-00391,Chennai,Chennai,2026-10-28,2026-10-28,delivered
+SHP-00392,Goa,Kochi,2026-10-01,2026-10-02,delivered
+SHP-00393,Bengaluru,Goa,2026-10-02,,exception
+SHP-00394,Kochi,Mumbai,2026-10-03,,exception
+SHP-00395,Mumbai,Bengaluru,2026-10-04,2026-10-05,delivered
+SHP-00396,Bengaluru,Mumbai,2026-10-05,,in transit
+SHP-00397,Pune,Pune,2026-10-06,,in transit
+SHP-00398,Mumbai,Chennai,2026-10-07,,in transit
+SHP-00399,Chennai,Mumbai,2026-10-08,,exception
+SHP-00400,Kochi,Pune,2026-10-09,,exception
+SHP-00401,Chennai,Chennai,2026-10-10,,in transit
+SHP-00402,Bengaluru,Goa,2026-10-11,2026-10-12,delivered
+SHP-00403,Pune,Chennai,2026-10-12,,exception
+SHP-00403,Goa,Kochi,2026-10-13,,exception
+SHP-00405,Chennai,Goa,2026-10-14,,exception
+SHP-00406,Mumbai,Pune,2026-10-15,2026-10-16,delivered
+SHP-00407,Mumbai,Kochi,2026-10-16,,exception
+SHP-00408,Pune,Mumbai,2026-10-17,2026-10-18,delivered
+SHP-00409,Goa,Mumbai,2026-10-18,,exception
+SHP-00410,Mumbai,Kochi,2026-10-19,2026-10-20,delivered
+,Kochi,Kochi,2026-10-20,,in transit
+SHP-00412,Chennai,Goa,2026-10-21,,exception
+SHP-00413,Kochi,Mumbai,2026-10-22,2026-10-23,delivered
+SHP-00414,Mumbai,Kochi,2026-10-23,,exception
+SHP-00415,Mumbai,Goa,2026-10-24,,exception
+SHP-00416,Chennai,Mumbai,2026-10-25,,exception
+SHP-00417,Kochi,Kochi,2026-10-26,2026-10-27,delivered
+SHP-00418,Chennai,Goa,2026-10-27,,in transit
+SHP-00419,Goa,Pune,2026-10-28,,in transit
+SHP-00420,Bengaluru,Goa,2026-10-01,2026-10-02,delivered
+SHP-00421,Mumbai,Mumbai,2026-10-02,,exception
+SHP-00422,Hyderabad,Pune,2026-10-03,2026-10-04,delivered
+SHP-00423,Pune,Goa,2026-10-04,,in transit
+SHP-00424,Bengaluru,Mumbai,2026-10-05,,in transit
+SHP-00425,Hyderabad,Kochi,2026-10-06,2026-10-07,delivered
+SHP-00426,Hyderabad,Kochi,2026-10-07,,exception
+SHP-00427,Bengaluru,Mumbai,2026-10-08,,in transit
+SHP-00428,Chennai,Bengaluru,2026-10-09,2026-10-10,delivered
+SHP-00429,Goa,Hyderabad,2026-10-10,,exception
+SHP-00430,Hyderabad,Kochi,2026-10-11,,exception
+SHP-00431,Chennai,Pune,2026-10-12,,exception
+SHP-00432,Chennai,Hyderabad,2026-10-13,,in transit
+SHP-00433,Mumbai,Chennai,2026-10-14,2026-10-15,delivered
+SHP-00434,Goa,Hyderabad,2026-10-15,,exception
+SHP-00435,Bengaluru,Kochi,2026-10-16,,in transit
+SHP-00436,Bengaluru,Kochi,2026-10-17,,exception
+SHP-00437,Goa,Mumbai,2026-10-18,,in transit
+SHP-00438,Hyderabad,Mumbai,2026-10-19,,in transit
+SHP-00439,Hyderabad,Mumbai,2026-10-20,,exception
+SHP-00440,Pune,Pune,2026-10-21,2026-10-22,delivered
+SHP-00441,Hyderabad,Goa,2026-10-22,,exception
+SHP-00442,Kochi,Goa,2026-10-23,2026-10-24,delivered
+SHP-00443,Kochi,Goa,2026-10-24,,in transit
+SHP-00444,Kochi,Goa,2026-10-25,,exception
+SHP-00445,Kochi,Bengaluru,2026-10-26,2026-10-27,delivered
+SHP-00446,Goa,Pune,2026-10-27,,in transit
+SHP-00447,Bengaluru,Mumbai,2026-10-28,,exception
+SHP-00448,Mumbai,Pune,2026-10-01,2026-10-02,delivered
+SHP-00449,Kochi,Kochi,2026-10-02,,in transit
+SHP-00450,Goa,Pune,2026-10-03,,exception
+SHP-00451,Mumbai,Kochi,2026-10-04,,in transit
+SHP-00452,Bengaluru,Hyderabad,2026-10-05,2026-10-06,delivered
+SHP-00453,Mumbai,Hyderabad,2026-10-06,,exception
+SHP-00454,Chennai,Kochi,2026-10-07,,in transit
+SHP-00455,Mumbai,Bengaluru,2026-10-08,,exception
+SHP-00456,Mumbai,Bengaluru,2026-10-09,,in transit
+SHP-00457,Hyderabad,Mumbai,2026-10-10,,exception
+SHP-00458,Hyderabad,Pune,2026-10-11,2026-10-12,delivered
+SHP-00459,Kochi,Goa,2026-10-12,,exception
+SHP-00460,Goa,Goa,2026-10-13,2026-10-14,delivered
+SHP-00461,Chennai,Pune,2026-10-14,,in transit
+SHP-00462,Chennai,Bengaluru,2026-10-15,,in transit
+SHP-00463,Mumbai,Goa,2026-10-16,2026-10-17,delivered
+SHP-00464,Hyderabad,Chennai,2026-10-17,,exception
+SHP-00465,Goa,Kochi,2026-10-18,,in transit
+SHP-00466,Pune,Bengaluru,2026-10-19,,in transit
+SHP-00467,Bengaluru,Chennai,2026-10-20,,in transit
+SHP-00468,Goa,Bengaluru,2026-10-21,,in transit
+SHP-00469,Mumbai,Kochi,2026-10-22,,exception
+SHP-00470,Bengaluru,Goa,2026-10-23,,exception
+SHP-00471,Goa,Pune,2026-10-24,,in transit
+SHP-00472,Pune,Chennai,2026-10-25,2026-10-26,delivered
+SHP-00473,Bengaluru,Bengaluru,2026-10-26,2026-10-27,delivered
+SHP-00474,Hyderabad,Bengaluru,2026-10-27,,in transit
+SHP-00475,Mumbai,Chennai,2026-10-28,2026-10-28,delivered
+SHP-00476,Bengaluru,Goa,2026-10-01,,exception
+SHP-00477,Mumbai,Hyderabad,2026-10-02,2026-10-03,delivered
+SHP-00478,Kochi,Chennai,2026-10-03,,exception
+SHP-00479,Kochi,Goa,2026-10-04,2026-10-05,delivered
+SHP-00480,Kochi,Kochi,2026-10-05,2026-10-06,delivered
+SHP-00481,Mumbai,Hyderabad,2026-10-06,,in transit
+SHP-00482,Pune,Mumbai,2026-10-07,2026-10-08,delivered
+SHP-00483,Bengaluru,Goa,2026-10-08,,exception
+SHP-00484,Hyderabad,Hyderabad,2026-10-09,2026-10-10,delivered
+SHP-00485,Pune,Goa,2026-10-10,2026-10-11,delivered
+SHP-00486,Pune,Bengaluru,2026-10-11,,in transit
+SHP-00487,Mumbai,Pune,2026-10-12,2026-10-13,delivered
+SHP-00488,Hyderabad,Mumbai,2026-10-13,2026-10-14,delivered
+SHP-00489,Kochi,Mumbai,2026-10-14,,exception
+SHP-00490,Bengaluru,Chennai,2026-10-15,,in transit
+SHP-00491,Kochi,Bengaluru,2026-10-16,,in transit
+SHP-00492,Hyderabad,Chennai,2026-10-17,,exception
+SHP-00493,Kochi,Pune,2026-10-18,,in transit
+SHP-00494,Bengaluru,Mumbai,2026-10-19,,in transit
+SHP-00495,Kochi,Mumbai,2026-10-20,,exception
+SHP-00496,Hyderabad,Mumbai,2026-10-21,,in transit
+SHP-00497,Chennai,Hyderabad,2026-10-22,,in transit
+SHP-00498,Pune,Kochi,2026-10-23,,in transit
+SHP-00499,Kochi,Bengaluru,2026-10-24,,exception
+SHP-00500,Chennai,Goa,2026-10-25,,in transit
+SHP-00501,Mumbai,Kochi,2026-10-26,,exception
+SHP-00502,Pune,Goa,2026-10-27,2026-10-28,delivered
+SHP-00503,Goa,Bengaluru,2026-10-28,,exception
+SHP-00504,Pune,Bengaluru,2026-10-01,2026-10-02,delivered
+SHP-00504,Goa,Kochi,2026-10-02,,in transit
+SHP-00506,Pune,Goa,2026-10-03,2026-10-04,delivered
+SHP-00507,Hyderabad,Bengaluru,2026-10-04,,in transit
+SHP-00508,Pune,Kochi,2026-10-05,2026-10-06,delivered
+SHP-00509,Goa,Bengaluru,2026-10-06,,exception
+SHP-00510,Bengaluru,Goa,2026-10-07,,exception
+SHP-00511,Bengaluru,Chennai,2026-10-08,2026-10-09,delivered
+SHP-00512,Bengaluru,Chennai,2026-10-09,,exception
+SHP-00513,Goa,Mumbai,2026-10-10,,in transit
+SHP-00514,Pune,Kochi,2026-10-11,2026-10-12,delivered
+SHP-00515,Hyderabad,Chennai,2026-10-12,,exception
+SHP-00516,Kochi,Bengaluru,2026-10-13,,in transit
+SHP-00517,Hyderabad,Hyderabad,2026-10-14,,in transit
+SHP-00518,Goa,Pune,2026-10-15,2026-10-16,delivered
+SHP-00519,Pune,Pune,2026-10-16,,in transit
+SHP-00520,Goa,Hyderabad,2026-10-17,,in transit
+SHP-00521,Goa,Mumbai,2026-10-18,,in transit
+SHP-00522,Bengaluru,Goa,2026-10-19,,in transit
+SHP-00523,Goa,Chennai,2026-10-20,,in transit
+SHP-00524,Chennai,Hyderabad,2026-10-21,,in transit
+SHP-00525,Goa,Bengaluru,2026-10-22,2026-10-23,delivered
+SHP-00526,Bengaluru,Mumbai,2026-10-23,,exception
+SHP-00527,Kochi,Chennai,2026-10-24,,exception
+SHP-00528,Chennai,Kochi,2026-10-25,,in transit
+SHP-00529,Chennai,Mumbai,2026-10-26,,exception
+SHP-00530,Bengaluru,Bengaluru,2026-10-27,,in transit
+SHP-00531,Kochi,Pune,2026-10-28,,exception
+SHP-00532,Goa,Bengaluru,2026-10-01,,in transit
+SHP-00533,Chennai,Bengaluru,2026-10-02,,in transit
+SHP-00534,Mumbai,Chennai,2026-10-03,2026-10-04,delivered
+SHP-00535,Pune,Kochi,2026-10-04,,exception
+SHP-00536,Hyderabad,Bengaluru,2026-10-05,,exception
+SHP-00537,Bengaluru,Goa,2026-10-06,2026-10-07,delivered
+SHP-00538,Bengaluru,Kochi,2026-10-07,,in transit
+SHP-00539,Mumbai,Chennai,2026-10-08,,exception
+SHP-00540,Chennai,Chennai,2026-10-09,2026-10-10,delivered
+SHP-00541,Mumbai,Chennai,2026-10-10,,in transit
+SHP-00542,Hyderabad,Pune,2026-10-11,2026-10-12,delivered
+SHP-00543,Mumbai,Mumbai,2026-10-12,2026-10-13,delivered
+SHP-00544,Bengaluru,Bengaluru,2026-10-13,,in transit
+SHP-00545,Pune,Mumbai,2026-10-14,,exception
+SHP-00546,Bengaluru,Bengaluru,2026-10-15,,exception
+SHP-00547,Mumbai,Bengaluru,2026-10-16,2026-10-17,delivered
+,Goa,Mumbai,2026-10-17,2026-10-18,delivered
+SHP-00549,Mumbai,Kochi,2026-10-18,,exception
+SHP-00550,Bengaluru,Kochi,2026-10-19,2026-10-20,delivered
+SHP-00551,Mumbai,Mumbai,2026-10-20,2026-10-21,delivered
+SHP-00552,Goa,Kochi,2026-10-21,2026-10-22,delivered
+SHP-00553,Bengaluru,Kochi,2026-10-22,2026-10-23,delivered
+SHP-00554,Bengaluru,Kochi,2026-10-23,,exception
+SHP-00555,Mumbai,Kochi,2026-10-24,2026-10-25,delivered
+SHP-00556,Chennai,Goa,2026-10-25,2026-10-26,delivered
+SHP-00557,Chennai,Bengaluru,2026-10-26,,in transit
+SHP-00558,Bengaluru,Bengaluru,2026-10-27,2026-10-28,delivered
+SHP-00559,Chennai,Chennai,2026-10-28,,exception
+SHP-00560,Hyderabad,Hyderabad,2026-10-01,,in transit
+SHP-00561,Hyderabad,Chennai,2026-10-02,,exception
+SHP-00562,Hyderabad,Pune,2026-10-03,,exception
+SHP-00563,Goa,Goa,2026-10-04,2026-10-05,delivered
+SHP-00564,Kochi,Goa,2026-10-05,2026-10-06,delivered
+SHP-00565,Goa,Pune,2026-10-06,2026-10-07,delivered
+SHP-00566,Kochi,Goa,2026-10-07,2026-10-08,delivered
+SHP-00567,Hyderabad,Pune,2026-10-08,2026-10-09,delivered
+SHP-00568,Goa,Hyderabad,2026-10-09,,in transit
+SHP-00569,Bengaluru,Goa,2026-10-10,2026-10-11,delivered
+SHP-00570,Hyderabad,Chennai,2026-10-11,2026-10-12,delivered
+SHP-00571,Goa,Goa,2026-10-12,,in transit
+SHP-00572,Pune,Kochi,2026-10-13,2026-10-14,delivered
+SHP-00573,Hyderabad,Kochi,2026-10-14,2026-10-15,delivered
+SHP-00574,Hyderabad,Bengaluru,2026-10-15,2026-10-16,delivered
+SHP-00575,Pune,Chennai,2026-10-16,,in transit
+SHP-00576,Chennai,Mumbai,2026-10-17,,exception
+SHP-00577,Goa,Kochi,2026-10-18,,in transit
+SHP-00578,Pune,Chennai,2026-10-19,,exception
+SHP-00579,Pune,Hyderabad,2026-10-20,,in transit
+SHP-00580,Chennai,Bengaluru,2026-10-21,,exception
+SHP-00581,Pune,Kochi,2026-10-22,,exception
+SHP-00582,Bengaluru,Chennai,2026-10-23,,in transit
+SHP-00583,Mumbai,Goa,2026-10-24,2026-10-25,delivered
+SHP-00584,Mumbai,Bengaluru,2026-10-25,,in transit
+SHP-00585,Mumbai,Bengaluru,2026-10-26,2026-10-27,delivered
+SHP-00586,Chennai,Chennai,2026-10-27,,in transit
+SHP-00587,Pune,Hyderabad,2026-10-28,,in transit
+SHP-00588,Hyderabad,Kochi,2026-10-01,2026-10-02,delivered
+SHP-00589,Bengaluru,Pune,2026-10-02,,exception
+SHP-00590,Bengaluru,Kochi,2026-10-03,,exception
+SHP-00591,Pune,Pune,2026-10-04,,in transit
+SHP-00592,Mumbai,Pune,2026-10-05,,in transit
+SHP-00593,Mumbai,Chennai,2026-10-06,,exception
+SHP-00594,Chennai,Goa,2026-10-07,,exception
+SHP-00595,Bengaluru,Goa,2026-10-08,,exception
+SHP-00596,Bengaluru,Goa,2026-10-09,,exception
+SHP-00597,Mumbai,Mumbai,2026-10-10,2026-10-11,delivered
+SHP-00598,Mumbai,Kochi,2026-10-11,2026-10-12,delivered
+SHP-00599,Mumbai,Mumbai,2026-10-12,,in transit
+SHP-00600,Chennai,Kochi,2026-10-13,,exception
+SHP-00601,Kochi,Bengaluru,2026-10-14,,in transit
+SHP-00602,Kochi,Hyderabad,2026-10-15,,in transit
+SHP-00603,Mumbai,Chennai,2026-10-16,,exception
+SHP-00604,Goa,Chennai,2026-10-17,2026-10-18,delivered
+SHP-00605,Mumbai,Chennai,2026-10-18,2026-10-19,delivered
+SHP-00605,Bengaluru,Kochi,2026-10-19,,exception
+SHP-00607,Pune,Chennai,2026-10-20,2026-10-21,delivered
+SHP-00608,Pune,Pune,2026-10-21,,exception
+SHP-00609,Bengaluru,Chennai,2026-10-22,,in transit
+SHP-00610,Kochi,Goa,2026-10-23,,in transit
+SHP-00611,Goa,Mumbai,2026-10-24,,exception
+SHP-00612,Chennai,Kochi,2026-10-25,,exception
+SHP-00613,Kochi,Kochi,2026-10-26,,exception
+SHP-00614,Pune,Pune,2026-10-27,2026-10-28,delivered
+SHP-00615,Hyderabad,Bengaluru,2026-10-28,2026-10-28,delivered
+SHP-00616,Hyderabad,Goa,2026-10-01,,in transit
+SHP-00617,Kochi,Goa,2026-10-02,2026-10-03,delivered
+SHP-00618,Kochi,Chennai,2026-10-03,,exception
+SHP-00619,Pune,Hyderabad,2026-10-04,,in transit
+SHP-00620,Goa,Pune,2026-10-05,,in transit
+SHP-00621,Pune,Bengaluru,2026-10-06,,exception
+SHP-00622,Pune,Chennai,2026-10-07,,exception
+SHP-00623,Bengaluru,Goa,2026-10-08,,exception
+SHP-00624,Kochi,Chennai,2026-10-09,,exception
+SHP-00625,Kochi,Bengaluru,2026-10-10,2026-10-11,delivered
+SHP-00626,Kochi,Kochi,2026-10-11,,in transit
+SHP-00627,Hyderabad,Goa,2026-10-12,2026-10-13,delivered
+SHP-00628,Pune,Bengaluru,2026-10-13,2026-10-14,delivered
+SHP-00629,Chennai,Hyderabad,2026-10-14,,in transit
+SHP-00630,Bengaluru,Chennai,2026-10-15,,exception
+SHP-00631,Bengaluru,Pune,2026-10-16,2026-10-17,delivered
+SHP-00632,Mumbai,Mumbai,2026-10-17,2026-10-18,delivered
+SHP-00633,Kochi,Hyderabad,2026-10-18,,in transit
+SHP-00634,Kochi,Bengaluru,2026-10-19,,in transit
+SHP-00635,Goa,Pune,2026-10-20,,in transit
+SHP-00636,Chennai,Chennai,2026-10-21,,exception
+SHP-00637,Hyderabad,Goa,2026-10-22,2026-10-23,delivered
+SHP-00638,Chennai,Bengaluru,2026-10-23,,exception
+SHP-00639,Kochi,Mumbai,2026-10-24,2026-10-25,delivered
+SHP-00640,Mumbai,Mumbai,2026-10-25,,exception
+SHP-00641,Mumbai,Mumbai,2026-10-26,,exception
+SHP-00642,Hyderabad,Goa,2026-10-27,,in transit
+SHP-00643,Chennai,Kochi,2026-10-28,,exception
+SHP-00644,Chennai,Kochi,2026-10-01,,in transit
+SHP-00645,Bengaluru,Pune,2026-10-02,,exception
+SHP-00646,Pune,Bengaluru,2026-10-03,,in transit
+SHP-00647,Chennai,Hyderabad,2026-10-04,,in transit
+SHP-00648,Pune,Chennai,2026-10-05,,in transit
+SHP-00649,Hyderabad,Kochi,2026-10-06,2026-10-07,delivered
+SHP-00650,Goa,Hyderabad,2026-10-07,2026-10-08,delivered
+SHP-00651,Kochi,Kochi,2026-10-08,,in transit
+SHP-00652,Chennai,Mumbai,2026-10-09,2026-10-10,delivered
+SHP-00653,Mumbai,Hyderabad,2026-10-10,,exception
+SHP-00654,Mumbai,Pune,2026-10-11,2026-10-12,delivered
+SHP-00655,Hyderabad,Pune,2026-10-12,,exception
+SHP-00656,Goa,Bengaluru,2026-10-13,,exception
+SHP-00657,Chennai,Mumbai,2026-10-14,,in transit
+SHP-00658,Chennai,Mumbai,2026-10-15,,exception
+SHP-00659,Mumbai,Chennai,2026-10-16,2026-10-17,delivered
+SHP-00660,Pune,Mumbai,2026-10-17,,in transit
+SHP-00661,Mumbai,Bengaluru,2026-10-18,,exception
+SHP-00662,Mumbai,Kochi,2026-10-19,,exception
+SHP-00663,Mumbai,Chennai,2026-10-20,2026-10-21,delivered
+SHP-00664,Hyderabad,Goa,2026-10-21,,in transit
+SHP-00665,Mumbai,Goa,2026-10-22,,exception
+SHP-00666,Kochi,Chennai,2026-10-23,,exception
+SHP-00667,Goa,Chennai,2026-10-24,,in transit
+SHP-00668,Mumbai,Pune,2026-10-25,2026-10-26,delivered
+SHP-00669,Pune,Chennai,2026-10-26,,in transit
+SHP-00670,Goa,Kochi,2026-10-27,,in transit
+SHP-00671,Kochi,Hyderabad,2026-10-28,,exception
+SHP-00672,Goa,Hyderabad,2026-10-01,,in transit
+SHP-00673,Pune,Bengaluru,2026-10-02,2026-10-03,delivered
+SHP-00674,Pune,Pune,2026-10-03,2026-10-04,delivered
+SHP-00675,Goa,Kochi,2026-10-04,2026-10-05,delivered
+SHP-00676,Bengaluru,Goa,2026-10-05,,in transit
+SHP-00677,Goa,Hyderabad,2026-10-06,,exception
+SHP-00678,Chennai,Hyderabad,2026-10-07,2026-10-08,delivered
+SHP-00679,Hyderabad,Hyderabad,2026-10-08,,in transit
+SHP-00680,Hyderabad,Goa,2026-10-09,,exception
+SHP-00681,Chennai,Hyderabad,2026-10-10,,exception
+SHP-00682,Mumbai,Mumbai,2026-10-11,,exception
+SHP-00683,Goa,Pune,2026-10-12,,exception
+SHP-00684,Bengaluru,Pune,2026-10-13,,in transit
+,Bengaluru,Pune,2026-10-14,,exception
+SHP-00686,Goa,Bengaluru,2026-10-15,,in transit
+SHP-00687,Hyderabad,Mumbai,2026-10-16,,in transit
+SHP-00688,Mumbai,Mumbai,2026-10-17,2026-10-18,delivered
+SHP-00689,Kochi,Goa,2026-10-18,,exception
+SHP-00690,Pune,Chennai,2026-10-19,,in transit
+SHP-00691,Pune,Chennai,2026-10-20,,in transit
+SHP-00692,Mumbai,Mumbai,2026-10-21,,in transit
+SHP-00693,Chennai,Kochi,2026-10-22,2026-10-23,delivered
+SHP-00694,Chennai,Bengaluru,2026-10-23,,in transit
+SHP-00695,Pune,Pune,2026-10-24,2026-10-25,delivered
+SHP-00696,Mumbai,Mumbai,2026-10-25,,exception
+SHP-00697,Pune,Goa,2026-10-26,,exception
+SHP-00698,Chennai,Mumbai,2026-10-27,,exception
+SHP-00699,Bengaluru,Hyderabad,2026-10-28,,exception
+SHP-00700,Pune,Mumbai,2026-10-01,,in transit
+SHP-00701,Hyderabad,Chennai,2026-10-02,,exception
+SHP-00702,Chennai,Goa,2026-10-03,,in transit
+SHP-00703,Bengaluru,Chennai,2026-10-04,,in transit
+SHP-00704,Bengaluru,Hyderabad,2026-10-05,,exception
+SHP-00705,Hyderabad,Bengaluru,2026-10-06,2026-10-07,delivered
+SHP-00706,Mumbai,Pune,2026-10-07,,in transit
+SHP-00706,Pune,Hyderabad,2026-10-08,,exception
+SHP-00708,Kochi,Kochi,2026-10-09,,in transit
+SHP-00709,Mumbai,Goa,2026-10-10,,in transit
+SHP-00710,Bengaluru,Pune,2026-10-11,,in transit
+SHP-00711,Goa,Bengaluru,2026-10-12,2026-10-13,delivered
+SHP-00712,Kochi,Chennai,2026-10-13,,exception
+SHP-00713,Chennai,Pune,2026-10-14,,in transit
+SHP-00714,Mumbai,Kochi,2026-10-15,,exception
+SHP-00715,Bengaluru,Goa,2026-10-16,,in transit
+SHP-00716,Pune,Goa,2026-10-17,,exception
+SHP-00717,Kochi,Chennai,2026-10-18,2026-10-19,delivered
+SHP-00718,Bengaluru,Hyderabad,2026-10-19,,exception
+SHP-00719,Kochi,Bengaluru,2026-10-20,,in transit
+SHP-00720,Bengaluru,Mumbai,2026-10-21,,exception
+SHP-00721,Pune,Bengaluru,2026-10-22,2026-10-23,delivered
+SHP-00722,Kochi,Pune,2026-10-23,2026-10-24,delivered
+SHP-00723,Bengaluru,Goa,2026-10-24,,in transit
+SHP-00724,Goa,Hyderabad,2026-10-25,,in transit
+SHP-00725,Bengaluru,Goa,2026-10-26,,exception
+SHP-00726,Bengaluru,Pune,2026-10-27,,exception
+SHP-00727,Bengaluru,Bengaluru,2026-10-28,2026-10-28,delivered
+SHP-00728,Pune,Kochi,2026-10-01,,in transit
+SHP-00729,Kochi,Kochi,2026-10-02,2026-10-03,delivered
+SHP-00730,Hyderabad,Kochi,2026-10-03,2026-10-04,delivered
+SHP-00731,Hyderabad,Hyderabad,2026-10-04,,in transit
+SHP-00732,Hyderabad,Chennai,2026-10-05,2026-10-06,delivered
+SHP-00733,Goa,Goa,2026-10-06,,in transit
+SHP-00734,Pune,Goa,2026-10-07,2026-10-08,delivered
+SHP-00735,Goa,Bengaluru,2026-10-08,,exception
+SHP-00736,Chennai,Bengaluru,2026-10-09,,exception
+SHP-00737,Goa,Pune,2026-10-10,,in transit
+SHP-00738,Pune,Mumbai,2026-10-11,2026-10-12,delivered
+SHP-00739,Hyderabad,Hyderabad,2026-10-12,2026-10-13,delivered
+SHP-00740,Goa,Pune,2026-10-13,,exception
+SHP-00741,Bengaluru,Mumbai,2026-10-14,2026-10-15,delivered
+SHP-00742,Mumbai,Kochi,2026-10-15,2026-10-16,delivered
+SHP-00743,Bengaluru,Hyderabad,2026-10-16,,exception
+SHP-00744,Pune,Kochi,2026-10-17,,in transit
+SHP-00745,Goa,Mumbai,2026-10-18,,exception
+SHP-00746,Pune,Hyderabad,2026-10-19,2026-10-20,delivered
+SHP-00747,Goa,Goa,2026-10-20,,in transit
+SHP-00748,Goa,Hyderabad,2026-10-21,,in transit
+SHP-00749,Bengaluru,Pune,2026-10-22,,in transit
+SHP-00750,Mumbai,Goa,2026-10-23,,in transit
+SHP-00751,Goa,Mumbai,2026-10-24,,in transit
+SHP-00752,Pune,Mumbai,2026-10-25,,exception
+SHP-00753,Goa,Hyderabad,2026-10-26,2026-10-27,delivered
+SHP-00754,Hyderabad,Goa,2026-10-27,,exception
+SHP-00755,Chennai,Bengaluru,2026-10-28,,in transit
+SHP-00756,Goa,Kochi,2026-10-01,,in transit
+SHP-00757,Chennai,Bengaluru,2026-10-02,,exception
+SHP-00758,Goa,Chennai,2026-10-03,,exception
+SHP-00759,Chennai,Goa,2026-10-04,,in transit
+SHP-00760,Kochi,Mumbai,2026-10-05,2026-10-06,delivered
+SHP-00761,Hyderabad,Goa,2026-10-06,,exception
+SHP-00762,Chennai,Hyderabad,2026-10-07,,in transit
+SHP-00763,Kochi,Chennai,2026-10-08,,in transit
+SHP-00764,Chennai,Mumbai,2026-10-09,,in transit
+SHP-00765,Kochi,Hyderabad,2026-10-10,,exception
+SHP-00766,Chennai,Kochi,2026-10-11,,in transit
+SHP-00767,Chennai,Kochi,2026-10-12,2026-10-13,delivered
+SHP-00768,Goa,Bengaluru,2026-10-13,2026-10-14,delivered
+SHP-00769,Kochi,Goa,2026-10-14,,exception
+SHP-00770,Hyderabad,Chennai,2026-10-15,2026-10-16,delivered
+SHP-00771,Goa,Mumbai,2026-10-16,,in transit
+SHP-00772,Goa,Hyderabad,2026-10-17,,exception
+SHP-00773,Mumbai,Mumbai,2026-10-18,,exception
+SHP-00774,Chennai,Chennai,2026-10-19,,exception
+SHP-00775,Kochi,Hyderabad,2026-10-20,2026-10-21,delivered
+SHP-00776,Pune,Bengaluru,2026-10-21,2026-10-22,delivered
+SHP-00777,Pune,Mumbai,2026-10-22,,exception
+SHP-00778,Goa,Kochi,2026-10-23,2026-10-24,delivered
+SHP-00779,Kochi,Chennai,2026-10-24,2026-10-25,delivered
+SHP-00780,Hyderabad,Mumbai,2026-10-25,2026-10-26,delivered
+SHP-00781,Goa,Pune,2026-10-26,,exception
+SHP-00782,Chennai,Chennai,2026-10-27,,in transit
+SHP-00783,Pune,Pune,2026-10-28,,in transit
+SHP-00784,Bengaluru,Pune,2026-10-01,2026-10-02,delivered
+SHP-00785,Hyderabad,Bengaluru,2026-10-02,,exception
+SHP-00786,Kochi,Mumbai,2026-10-03,2026-10-04,delivered
+SHP-00787,Pune,Kochi,2026-10-04,2026-10-05,delivered
+SHP-00788,Pune,Mumbai,2026-10-05,2026-10-06,delivered
+SHP-00789,Bengaluru,Bengaluru,2026-10-06,2026-10-07,delivered
+SHP-00790,Pune,Kochi,2026-10-07,2026-10-08,delivered
+SHP-00791,Pune,Pune,2026-10-08,2026-10-09,delivered
+SHP-00792,Goa,Pune,2026-10-09,,exception
+SHP-00793,Chennai,Mumbai,2026-10-10,,exception
+SHP-00794,Chennai,Bengaluru,2026-10-11,,in transit
+SHP-00795,Kochi,Kochi,2026-10-12,,in transit
+SHP-00796,Chennai,Kochi,2026-10-13,,exception
+SHP-00797,Kochi,Hyderabad,2026-10-14,2026-10-15,delivered
+SHP-00798,Bengaluru,Bengaluru,2026-10-15,,exception
+SHP-00799,Goa,Pune,2026-10-16,2026-10-17,delivered
+SHP-00800,Goa,Kochi,2026-10-17,,exception
+SHP-00801,Chennai,Kochi,2026-10-18,2026-10-19,delivered
+SHP-00802,Kochi,Goa,2026-10-19,,exception
+SHP-00803,Hyderabad,Goa,2026-10-20,,exception
+SHP-00804,Mumbai,Bengaluru,2026-10-21,,exception
+SHP-00805,Bengaluru,Hyderabad,2026-10-22,,in transit
+SHP-00806,Chennai,Bengaluru,2026-10-23,2026-10-24,delivered
+SHP-00807,Chennai,Kochi,2026-10-24,,in transit
+SHP-00807,Chennai,Goa,2026-10-25,2026-10-26,delivered
+SHP-00809,Chennai,Kochi,2026-10-26,2026-10-27,delivered
+SHP-00810,Pune,Mumbai,2026-10-27,,in transit
+SHP-00811,Mumbai,Kochi,2026-10-28,,exception
+SHP-00812,Goa,Bengaluru,2026-10-01,2026-10-02,delivered
+SHP-00813,Kochi,Kochi,2026-10-02,2026-10-03,delivered
+SHP-00814,Goa,Bengaluru,2026-10-03,2026-10-04,delivered
+SHP-00815,Kochi,Chennai,2026-10-04,,in transit
+SHP-00816,Mumbai,Mumbai,2026-10-05,,in transit
+SHP-00817,Mumbai,Mumbai,2026-10-06,,exception
+SHP-00818,Hyderabad,Mumbai,2026-10-07,,in transit
+SHP-00819,Mumbai,Kochi,2026-10-08,,exception
+SHP-00820,Kochi,Goa,2026-10-09,,exception
+SHP-00821,Bengaluru,Mumbai,2026-10-10,2026-10-11,delivered
+,Mumbai,Pune,2026-10-11,2026-10-12,delivered
+SHP-00823,Pune,Kochi,2026-10-12,2026-10-13,delivered
+SHP-00824,Chennai,Chennai,2026-10-13,,in transit
+SHP-00825,Bengaluru,Kochi,2026-10-14,,in transit
+SHP-00826,Mumbai,Pune,2026-10-15,,in transit
+SHP-00827,Mumbai,Hyderabad,2026-10-16,,exception
+SHP-00828,Mumbai,Kochi,2026-10-17,,exception
+SHP-00829,Chennai,Bengaluru,2026-10-18,,in transit
+SHP-00830,Pune,Mumbai,2026-10-19,,in transit
+SHP-00831,Bengaluru,Goa,2026-10-20,,in transit
+SHP-00832,Chennai,Bengaluru,2026-10-21,2026-10-22,delivered
+SHP-00833,Mumbai,Kochi,2026-10-22,,exception
+SHP-00834,Goa,Bengaluru,2026-10-23,,exception
+SHP-00835,Hyderabad,Chennai,2026-10-24,,exception
+SHP-00836,Goa,Pune,2026-10-25,2026-10-26,delivered
+SHP-00837,Goa,Mumbai,2026-10-26,,exception
+SHP-00838,Hyderabad,Chennai,2026-10-27,2026-10-28,delivered
+SHP-00839,Goa,Bengaluru,2026-10-28,2026-10-28,delivered
+SHP-00840,Kochi,Mumbai,2026-10-01,,in transit
+SHP-00841,Chennai,Pune,2026-10-02,,exception
+SHP-00842,Bengaluru,Mumbai,2026-10-03,2026-10-04,delivered
+SHP-00843,Kochi,Mumbai,2026-10-04,,in transit
+SHP-00844,Pune,Hyderabad,2026-10-05,2026-10-06,delivered
+SHP-00845,Kochi,Mumbai,2026-10-06,,exception
+SHP-00846,Bengaluru,Kochi,2026-10-07,,in transit
+SHP-00847,Chennai,Chennai,2026-10-08,2026-10-09,delivered
+SHP-00848,Hyderabad,Mumbai,2026-10-09,,exception
+SHP-00849,Mumbai,Pune,2026-10-10,,exception
+SHP-00850,Kochi,Goa,2026-10-11,2026-10-12,delivered
+SHP-00851,Bengaluru,Mumbai,2026-10-12,,in transit
+SHP-00852,Pune,Kochi,2026-10-13,2026-10-14,delivered
+SHP-00853,Mumbai,Hyderabad,2026-10-14,,exception
+SHP-00854,Hyderabad,Goa,2026-10-15,2026-10-16,delivered
+SHP-00855,Mumbai,Hyderabad,2026-10-16,2026-10-17,delivered
+SHP-00856,Mumbai,Chennai,2026-10-17,,exception
+SHP-00857,Goa,Kochi,2026-10-18,,exception
+SHP-00858,Kochi,Bengaluru,2026-10-19,,exception
+SHP-00859,Pune,Pune,2026-10-20,2026-10-21,delivered
+SHP-00860,Kochi,Goa,2026-10-21,,in transit
+SHP-00861,Bengaluru,Bengaluru,2026-10-22,2026-10-23,delivered
+SHP-00862,Bengaluru,Hyderabad,2026-10-23,,exception
+SHP-00863,Pune,Hyderabad,2026-10-24,,in transit
+SHP-00864,Hyderabad,Goa,2026-10-25,2026-10-26,delivered
+SHP-00865,Hyderabad,Goa,2026-10-26,2026-10-27,delivered
+SHP-00866,Chennai,Kochi,2026-10-27,,in transit
+SHP-00867,Pune,Kochi,2026-10-28,,exception
+SHP-00868,Goa,Pune,2026-10-01,,in transit
+SHP-00869,Pune,Chennai,2026-10-02,2026-10-03,delivered
+SHP-00870,Kochi,Mumbai,2026-10-03,2026-10-04,delivered
+SHP-00871,Bengaluru,Mumbai,2026-10-04,,exception
+SHP-00872,Mumbai,Goa,2026-10-05,,exception
+SHP-00873,Goa,Pune,2026-10-06,,in transit
+SHP-00874,Hyderabad,Kochi,2026-10-07,2026-10-08,delivered
+SHP-00875,Chennai,Mumbai,2026-10-08,,exception
+SHP-00876,Bengaluru,Pune,2026-10-09,,in transit
+SHP-00877,Hyderabad,Goa,2026-10-10,,in transit
+SHP-00878,Bengaluru,Pune,2026-10-11,,exception
+SHP-00879,Goa,Hyderabad,2026-10-12,2026-10-13,delivered
+SHP-00880,Pune,Goa,2026-10-13,,in transit
+SHP-00881,Goa,Chennai,2026-10-14,2026-10-15,delivered
+SHP-00882,Hyderabad,Kochi,2026-10-15,,exception
+SHP-00883,Hyderabad,Kochi,2026-10-16,2026-10-17,delivered
+SHP-00884,Hyderabad,Kochi,2026-10-17,,exception
+SHP-00885,Kochi,Goa,2026-10-18,,exception
+SHP-00886,Kochi,Hyderabad,2026-10-19,2026-10-20,delivered
+SHP-00887,Pune,Kochi,2026-10-20,,exception
+SHP-00888,Bengaluru,Kochi,2026-10-21,2026-10-22,delivered
+SHP-00889,Pune,Chennai,2026-10-22,,exception
+SHP-00890,Bengaluru,Hyderabad,2026-10-23,,exception
+SHP-00891,Pune,Hyderabad,2026-10-24,,exception
+SHP-00892,Bengaluru,Pune,2026-10-25,2026-10-26,delivered
+SHP-00893,Pune,Kochi,2026-10-26,,exception
+SHP-00894,Chennai,Goa,2026-10-27,,exception
+SHP-00895,Chennai,Chennai,2026-10-28,2026-10-28,delivered
+SHP-00896,Goa,Pune,2026-10-01,,exception
+SHP-00897,Bengaluru,Hyderabad,2026-10-02,,in transit
+SHP-00898,Mumbai,Pune,2026-10-03,,exception
+SHP-00899,Chennai,Mumbai,2026-10-04,,exception
+SHP-00900,Pune,Kochi,2026-10-05,,exception
+SHP-00901,Kochi,Mumbai,2026-10-06,,exception
+SHP-00902,Goa,Goa,2026-10-07,2026-10-08,delivered
+SHP-00903,Mumbai,Kochi,2026-10-08,,exception
+SHP-00904,Chennai,Bengaluru,2026-10-09,,in transit
+SHP-00905,Hyderabad,Mumbai,2026-10-10,2026-10-11,delivered
+SHP-00906,Mumbai,Mumbai,2026-10-11,,in transit
+SHP-00907,Kochi,Pune,2026-10-12,2026-10-13,delivered
+SHP-00908,Kochi,Goa,2026-10-13,2026-10-14,delivered
+SHP-00908,Kochi,Bengaluru,2026-10-14,,exception
+SHP-00910,Mumbai,Hyderabad,2026-10-15,,in transit
+SHP-00911,Pune,Pune,2026-10-16,,in transit
+SHP-00912,Kochi,Hyderabad,2026-10-17,2026-10-18,delivered
+SHP-00913,Chennai,Kochi,2026-10-18,,in transit
+SHP-00914,Hyderabad,Hyderabad,2026-10-19,,in transit
+SHP-00915,Chennai,Kochi,2026-10-20,2026-10-21,delivered
+SHP-00916,Goa,Pune,2026-10-21,,in transit
+SHP-00917,Hyderabad,Goa,2026-10-22,,in transit
+SHP-00918,Goa,Kochi,2026-10-23,2026-10-24,delivered
+SHP-00919,Bengaluru,Kochi,2026-10-24,,exception
+SHP-00920,Goa,Hyderabad,2026-10-25,2026-10-26,delivered
+SHP-00921,Pune,Mumbai,2026-10-26,,in transit
+SHP-00922,Kochi,Mumbai,2026-10-27,,in transit
+SHP-00923,Chennai,Mumbai,2026-10-28,2026-10-28,delivered
+SHP-00924,Mumbai,Hyderabad,2026-10-01,,exception
+SHP-00925,Pune,Kochi,2026-10-02,2026-10-03,delivered
+SHP-00926,Chennai,Kochi,2026-10-03,2026-10-04,delivered
+SHP-00927,Pune,Goa,2026-10-04,,in transit
+SHP-00928,Bengaluru,Mumbai,2026-10-05,,exception
+SHP-00929,Pune,Chennai,2026-10-06,,in transit
+SHP-00930,Mumbai,Hyderabad,2026-10-07,2026-10-08,delivered
+SHP-00931,Bengaluru,Kochi,2026-10-08,,in transit
+SHP-00932,Kochi,Chennai,2026-10-09,,in transit
+SHP-00933,Chennai,Pune,2026-10-10,,in transit
+SHP-00934,Hyderabad,Kochi,2026-10-11,,exception
+SHP-00935,Kochi,Chennai,2026-10-12,,exception
+SHP-00936,Pune,Mumbai,2026-10-13,,in transit
+SHP-00937,Kochi,Goa,2026-10-14,,exception
+SHP-00938,Bengaluru,Pune,2026-10-15,,exception
+SHP-00939,Hyderabad,Chennai,2026-10-16,2026-10-17,delivered
+SHP-00940,Kochi,Goa,2026-10-17,,in transit
+SHP-00941,Pune,Kochi,2026-10-18,,in transit
+SHP-00942,Hyderabad,Pune,2026-10-19,2026-10-20,delivered
+SHP-00943,Mumbai,Pune,2026-10-20,,exception
+SHP-00944,Chennai,Chennai,2026-10-21,2026-10-22,delivered
+SHP-00945,Bengaluru,Kochi,2026-10-22,2026-10-23,delivered
+SHP-00946,Pune,Mumbai,2026-10-23,,in transit
+SHP-00947,Pune,Pune,2026-10-24,2026-10-25,delivered
+SHP-00948,Kochi,Pune,2026-10-25,2026-10-26,delivered
+SHP-00949,Hyderabad,Mumbai,2026-10-26,,in transit
+SHP-00950,Bengaluru,Goa,2026-10-27,,exception
+SHP-00951,Pune,Kochi,2026-10-28,,in transit
+SHP-00952,Goa,Pune,2026-10-01,,exception
+SHP-00953,Mumbai,Bengaluru,2026-10-02,,exception
+SHP-00954,Kochi,Mumbai,2026-10-03,,exception
+SHP-00955,Kochi,Kochi,2026-10-04,2026-10-05,delivered
+SHP-00956,Chennai,Mumbai,2026-10-05,,exception
+SHP-00957,Kochi,Goa,2026-10-06,,exception
+SHP-00958,Goa,Bengaluru,2026-10-07,,exception
+,Chennai,Pune,2026-10-08,,exception
+SHP-00960,Kochi,Bengaluru,2026-10-09,,in transit
+SHP-00961,Pune,Hyderabad,2026-10-10,,exception
+SHP-00962,Chennai,Pune,2026-10-11,,exception
+SHP-00963,Hyderabad,Pune,2026-10-12,,in transit
+SHP-00964,Bengaluru,Pune,2026-10-13,,exception
+SHP-00965,Hyderabad,Goa,2026-10-14,,in transit
+SHP-00966,Hyderabad,Chennai,2026-10-15,,exception
+SHP-00967,Bengaluru,Chennai,2026-10-16,,exception
+SHP-00968,Chennai,Mumbai,2026-10-17,2026-10-18,delivered
+SHP-00969,Mumbai,Hyderabad,2026-10-18,,in transit
+SHP-00970,Bengaluru,Hyderabad,2026-10-19,,in transit
+SHP-00971,Pune,Goa,2026-10-20,,in transit
+SHP-00972,Mumbai,Goa,2026-10-21,,exception
+SHP-00973,Bengaluru,Chennai,2026-10-22,,exception
+SHP-00974,Hyderabad,Pune,2026-10-23,,exception
+SHP-00975,Pune,Kochi,2026-10-24,2026-10-25,delivered
+SHP-00976,Mumbai,Pune,2026-10-25,,exception
+SHP-00977,Kochi,Hyderabad,2026-10-26,,in transit
+SHP-00978,Pune,Kochi,2026-10-27,,in transit
+SHP-00979,Kochi,Bengaluru,2026-10-28,,exception
+SHP-00980,Bengaluru,Bengaluru,2026-10-01,,exception
+SHP-00981,Kochi,Pune,2026-10-02,,exception
+SHP-00982,Hyderabad,Hyderabad,2026-10-03,,in transit
+SHP-00983,Pune,Kochi,2026-10-04,,in transit
+SHP-00984,Kochi,Goa,2026-10-05,2026-10-06,delivered
+SHP-00985,Bengaluru,Hyderabad,2026-10-06,,in transit
+SHP-00986,Bengaluru,Mumbai,2026-10-07,,exception
+SHP-00987,Mumbai,Kochi,2026-10-08,,in transit
+SHP-00988,Goa,Bengaluru,2026-10-09,,exception
+SHP-00989,Kochi,Chennai,2026-10-10,,in transit
+SHP-00990,Bengaluru,Pune,2026-10-11,,exception
+SHP-00991,Mumbai,Goa,2026-10-12,,in transit
+SHP-00992,Goa,Goa,2026-10-13,,in transit
+SHP-00993,Kochi,Chennai,2026-10-14,2026-10-15,delivered
+SHP-00994,Bengaluru,Chennai,2026-10-15,,in transit
+SHP-00995,Mumbai,Bengaluru,2026-10-16,,in transit
+SHP-00996,Bengaluru,Mumbai,2026-10-17,,in transit
+SHP-00997,Hyderabad,Goa,2026-10-18,2026-10-19,delivered
+SHP-00998,Kochi,Pune,2026-10-19,,exception
+SHP-00999,Kochi,Hyderabad,2026-10-20,,exception
+SHP-01000,Pune,Bengaluru,2026-10-21,2026-10-22,delivered
