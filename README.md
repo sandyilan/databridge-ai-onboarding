@@ -72,9 +72,11 @@ If Ollama is unavailable, DataBridge continues with alias rules and clearly repo
 
 ## Mapping evaluation
 
-Evaluation run: **2026-12-05**.
+Evaluation run: **2026-12-06**.
 
-`scripts/evaluate_mapping.py` evaluates 40 header variants. Alias rules achieved **93.33% field accuracy**. The Ollama comparison could not be scored in this run because the local Ollama service was unavailable on port 11434; the script records that state instead of substituting a result.
+`scripts/evaluate_mapping.py` compares alias rules with local Ollama mapping across 40 synthetic header variants: 28 alias-style sets and 12 held-out sets that are not included in the alias list. The alias rules scored **70.00% overall**: **100.00%** on alias-style headers and **0.00%** on held-out headers. Local Ollama scored **100.00% overall**, including **100.00%** on the held-out set.
+
+This is a small synthetic evaluation, not a production benchmark. The held-out result shows that header-name rules depend on aliases already defined by the application; every AI suggestion still requires human confirmation.
 
 ```powershell
 .\.venv\Scripts\python.exe scripts/generate_messy_data.py
