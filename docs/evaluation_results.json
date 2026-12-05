@@ -1,0 +1,177 @@
+{
+  "evaluated_at": "2026-12-05",
+  "variant_count": 40,
+  "rules": {
+    "variants_attempted": 40,
+    "variants_scored": 40,
+    "field_accuracy": 0.9333,
+    "failures": []
+  },
+  "ollama": {
+    "variants_attempted": 40,
+    "variants_scored": 0,
+    "field_accuracy": null,
+    "failures": [
+      {
+        "variant": "variant_01",
+        "error": "ConnectionError"
+      },
+      {
+        "variant": "variant_02",
+        "error": "ConnectionError"
+      },
+      {
+        "variant": "variant_03",
+        "error": "ConnectionError"
+      },
+      {
+        "variant": "variant_04",
+        "error": "ConnectionError"
+      },
+      {
+        "variant": "variant_05",
+        "error": "ConnectionError"
+      },
+      {
+        "variant": "variant_06",
+        "error": "ConnectionError"
+      },
+      {
+        "variant": "variant_07",
+        "error": "ConnectionError"
+      },
+      {
+        "variant": "variant_08",
+        "error": "ConnectionError"
+      },
+      {
+        "variant": "variant_09",
+        "error": "ConnectionError"
+      },
+      {
+        "variant": "variant_10",
+        "error": "ConnectionError"
+      },
+      {
+        "variant": "variant_11",
+        "error": "ConnectionError"
+      },
+      {
+        "variant": "variant_12",
+        "error": "ConnectionError"
+      },
+      {
+        "variant": "variant_13",
+        "error": "ConnectionError"
+      },
+      {
+        "variant": "variant_14",
+        "error": "ConnectionError"
+      },
+      {
+        "variant": "variant_15",
+        "error": "ConnectionError"
+      },
+      {
+        "variant": "variant_16",
+        "error": "ConnectionError"
+      },
+      {
+        "variant": "variant_17",
+        "error": "ConnectionError"
+      },
+      {
+        "variant": "variant_18",
+        "error": "ConnectionError"
+      },
+      {
+        "variant": "variant_19",
+        "error": "ConnectionError"
+      },
+      {
+        "variant": "variant_20",
+        "error": "ConnectionError"
+      },
+      {
+        "variant": "variant_21",
+        "error": "ConnectionError"
+      },
+      {
+        "variant": "variant_22",
+        "error": "ConnectionError"
+      },
+      {
+        "variant": "variant_23",
+        "error": "ConnectionError"
+      },
+      {
+        "variant": "variant_24",
+        "error": "ConnectionError"
+      },
+      {
+        "variant": "variant_25",
+        "error": "ConnectionError"
+      },
+      {
+        "variant": "variant_26",
+        "error": "ConnectionError"
+      },
+      {
+        "variant": "variant_27",
+        "error": "ConnectionError"
+      },
+      {
+        "variant": "variant_28",
+        "error": "ConnectionError"
+      },
+      {
+        "variant": "variant_29",
+        "error": "ConnectionError"
+      },
+      {
+        "variant": "variant_30",
+        "error": "ConnectionError"
+      },
+      {
+        "variant": "variant_31",
+        "error": "ConnectionError"
+      },
+      {
+        "variant": "variant_32",
+        "error": "ConnectionError"
+      },
+      {
+        "variant": "variant_33",
+        "error": "ConnectionError"
+      },
+      {
+        "variant": "variant_34",
+        "error": "ConnectionError"
+      },
+      {
+        "variant": "variant_35",
+        "error": "ConnectionError"
+      },
+      {
+        "variant": "variant_36",
+        "error": "ConnectionError"
+      },
+      {
+        "variant": "variant_37",
+        "error": "ConnectionError"
+      },
+      {
+        "variant": "variant_38",
+        "error": "ConnectionError"
+      },
+      {
+        "variant": "variant_39",
+        "error": "ConnectionError"
+      },
+      {
+        "variant": "variant_40",
+        "error": "ConnectionError"
+      }
+    ]
+  }
+}
